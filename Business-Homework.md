@@ -7,6 +7,7 @@
 * No damaging the other robot
 * No excessive physical contact is allowed
 * We have a workspace and a computer
+* We have 4 team members
 
 ### Assumptions
 * Each team member has sufficient time to complete their tasks
@@ -14,3 +15,5 @@
 * We can correctly identify game objects using vision information
 * The final match will have no significant disasters that will prevent our robot from working
 * Everybody will follow rules and there will be no attempts to sabotage anyone's robots
+* Every team's equipment is functionally equivalent
+* Being assigned to a certain side of the arena does not give an advantage
