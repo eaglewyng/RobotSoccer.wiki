@@ -2,6 +2,7 @@
 ### Due Dates
 * Simulator competition on Wednesday
 * February 3rd: Skills
+
 ### Todo this week
 * Get ODROID Working
 * Get motors spinning
