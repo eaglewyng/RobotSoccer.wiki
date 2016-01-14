@@ -9,3 +9,8 @@
 * Get some sort of AI working
 * Vision: Be able to recognize colours and capture images
 
+
+### Decisions
+* Use Python for higher level decision making and C for lower level code
+
+
