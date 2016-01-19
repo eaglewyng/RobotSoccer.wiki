@@ -1,8 +1,10 @@
 ##Customer Needs Table
-1. Who is the customer or a potential user?
+**1. Who is the customer or a potential user?**
+
 _The robot soccer audience is our customer, along with Dr. Archibald._
 
-2. What are the key features that would make your product successful?
+**2. What are the key features that would make your product successful?**
+
 * _Outscore the opposing team_
 * _Accurate kicking_
 * _Strong AI_
@@ -10,16 +12,19 @@ _The robot soccer audience is our customer, along with Dr. Archibald._
 * _Stable chassis that is durable_
 * _A robust control system_
 
-3. Describe the competition for your product.
+**3. Describe the competition for your product.**
+
 * _Teams 2-10 are our competition in this case, and they have started out with the same exact materials as us_
 * _Different teams have members with different backgrounds that may give them advantages and disadvantages relative to us; our strengths lie in low level programming_
 
-4. What are the areas where you can differentiate your product from the competition?
+**4. What are the areas where you can differentiate your product from the competition?**
+
 * _We can make our robot more aesthetically pleasing than the other robots_
 * _Our robot will have AI that includes passing plays--that is, the robots will execute plays based on where its teammate is and make intelligent decisions based off of it_
 * _We could put a kicker on two sides of our robot instead of one_
 
-5. How would you set a priority on the needs that are identified?
+**5. How would you set a priority on the needs that are identified?**
+
 _To set a priority on needs that are identified, we will consider which needs are most important to our main need, that is, winning games of soccer. Those needs will be prioritized over others such as aesthetics, which do not have an effect on the objective performance of our robot._
 
 
