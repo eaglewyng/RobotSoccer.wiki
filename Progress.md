@@ -1,4 +1,6 @@
 #System Architecture
+* Changed password for jarjar1
+* Bookmarked jarjar1's drive on nautilus
 * TODO: Got robots to respond to commands sent over wifi
 * Got roboclaw to respond to serial commands and spin motor (1/19/2016)
 * Set the boards up on the lab wifi network (1/18/2016)
