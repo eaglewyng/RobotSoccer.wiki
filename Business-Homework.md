@@ -1,17 +1,18 @@
 ##Concept Alternatives
-Kicker:
-1. Put two kickers on our robot
-2. Put three kickers on our robot
-3. Use solenoids
-4. Pneumatic actuators
-5. Compressed air
-6. Camera flash power supply for extra kick
 
 - "Mental attacks" on other robots (use default username and password to get into their robots, use lots of bandwidth on wifi, etc).
 - Speaker for audio feedback and music (smacktalk)
 - Backspinner for dribbling the ball
 - AI Confusion Tactics: intentionally program AI that confuses the other team's robots by circling around them, doing weird things with the ball, etc.
 - AI intelligence: Using bank shots (off the wall shots) to get goals and implementing passing  in our two robots.
+
+####Kicker:
+1. Put two kickers on our robot
+2. Put three kickers on our robot
+3. Use solenoids
+4. Pneumatic actuators
+5. Compressed air
+6. Camera flash power supply for extra kick
 
 ##Customer Needs Table
 **1. Who is the customer or a potential user?**
