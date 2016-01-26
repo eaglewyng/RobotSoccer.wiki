@@ -1,3 +1,13 @@
+#January 26th, 2016
+### Due Dates
+* Skills competition -- next week
+
+### Todo/Assignments
+* Make the code extensible and able to be called by other functions
+* Finish the robots
+* Get connected to camera
+* Send commands to robots using ROS
+
 # January 14th, 2016
 ### Due Dates
 * Simulator competition on Wednesday
