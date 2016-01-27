@@ -1,3 +1,6 @@
+##Product Specifications (PSD)
+https://docs.google.com/document/d/1oEYuRGVO3pmxS7CcfH8aFXBunRLABFOFmy1tDkCnjr0/edit?usp=sharing
+
 ##Concept Alternatives
 
 - "Mental attacks" on other robots (use default username and password to get into their robots, use lots of bandwidth on wifi, etc).
