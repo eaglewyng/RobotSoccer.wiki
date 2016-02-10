@@ -1,3 +1,6 @@
+##Concept Generation & Selection document (CG&S)
+https://docs.google.com/document/d/13QItEV31EI2CFZ6gXXnCU4ldldXR6gvC4n68OZt9R5c/edit?usp=sharing
+
 ##Product Specifications (PSD)
 https://docs.google.com/document/d/1oEYuRGVO3pmxS7CcfH8aFXBunRLABFOFmy1tDkCnjr0/edit?usp=sharing
 
