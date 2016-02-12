@@ -1,3 +1,19 @@
+##Task List
+**Artificial Intelligence & System Architecture**
+- Finish simple defensive strategy
+- Finish simple offensive strategy
+- Get second robot connected to ROS CORE
+- Get communication working between computer and two robots
+- Finish 2 robot defensive strategy
+- Finish 2 robot offensive strategy
+
+**Computer Vision**
+
+**Motion Control**
+
+**Mechanical Systems**
+
+
 ##Concept Generation & Selection document (CG&S)
 https://docs.google.com/document/d/13QItEV31EI2CFZ6gXXnCU4ldldXR6gvC4n68OZt9R5c/edit?usp=sharing
 
