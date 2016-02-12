@@ -28,6 +28,12 @@ between the two
 
 **Mechanical Systems**
 
+1. Purchase and install kicker
+2. Assemble 3 new wheels
+3. Cut chassis for second robot
+4. Assemble second robot
+5. Create jerseys for both robots
+
 
 ##Concept Generation & Selection document (CG&S)
 https://docs.google.com/document/d/13QItEV31EI2CFZ6gXXnCU4ldldXR6gvC4n68OZt9R5c/edit?usp=sharing
