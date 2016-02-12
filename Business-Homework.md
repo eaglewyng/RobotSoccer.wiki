@@ -10,6 +10,13 @@
 
 **Computer Vision**
 
+0. Track the home robot and ball simultaneously
+1. Track the home robot, away robot, and ball simultaneously
+2. Track both home robots simultaneously and be able to differentiate
+between the two
+3. Track all four robots and the ball simultaneously
+4. Implement automatic calibration of field
+
 **Motion Control**
 
 1. Improve linear direction of robot
