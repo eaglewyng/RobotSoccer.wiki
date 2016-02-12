@@ -2,15 +2,10 @@
 **Artificial Intelligence & System Architecture**
 
 1. Finish simple defensive strategy
-
 2. Finish simple offensive strategy
-
 3. Get second robot connected to ROS CORE
-
 4. Get communication working between computer and two robots
-
 5. Finish 2 robot defensive strategy
-
 6. Finish 2 robot offensive strategy
 
 **Computer Vision**
@@ -18,15 +13,10 @@
 **Motion Control**
 
 1. Improve linear direction of robot
-
 2. Get robot to accurately face a specified location
-
 3. Get robot to better adapt to changes of a moving target that it is tracking
-
 4. Get second robot (once it's built) to do the same as the first robot (in terms of linear and rotational movement)
-
 5. Make sure robots are programmed to not run into each other
-
 6. Make sure both robots are calibrated correctly
 
 **Mechanical Systems**
